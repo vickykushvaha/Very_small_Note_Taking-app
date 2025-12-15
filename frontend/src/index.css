@@ -1,0 +1,7 @@
+:root {
+    --navbar-height: 70px;   /* same as navbar height */
+}
+
+body {
+    padding-top: var(--navbar-height); /* auto adjust */
+}

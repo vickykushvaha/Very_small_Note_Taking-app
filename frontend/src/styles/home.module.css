@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;  /* ❗ Correct fix */
+}
+
+.main_components {
+  background-color: rgb(37, 45, 65);
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* This will contain cards in rows of 3 */
+.hero_section {
+  display: flex;
+  flex-wrap: wrap;          /* ⭐ next row */
+  justify-content: center;  /* center items */
+  align-items: flex-start;
+  gap: 25px;                /* gap between cards */
+  width: 100%;
+  max-width: 1300px;        /* perfect limit */
+  padding: 20px;
+}

@@ -1,0 +1,155 @@
+/* EACH CARD */
+.NoteCard_container {
+  flex: 0 0 calc(33.33% - 20px);   /* ⭐ EXACT 3 CARDS PER ROW */
+  max-width: calc(33.33% - 20px);
+  min-width: 280px;                /* Mobile safe */
+
+  padding: 18px;
+  border-radius: 15px;
+  background: #424242;
+  border: 1px solid #e3e3e3;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.NoteCard_container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+}
+
+/* inner content */
+.NoteCard_content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.NoteCard_header {
+  font-size: 14px;
+  color: #bfbfbf;
+}
+
+.NoteCard_title {
+  font-size: 17px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* EXPAND CONTENT */
+.NoteCard_fullContent {
+  background: #f2f2f2;
+  color: #333;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+
+  margin-top: 10px;
+  max-height: 200px;
+  overflow-y: auto;          /* ⭐ Scroll */
+
+  animation: openCard .25s ease;
+}
+
+/* Scrollbar */
+.NoteCard_fullContent::-webkit-scrollbar {
+  width: 7px;
+}
+.NoteCard_fullContent::-webkit-scrollbar-thumb {
+  background: #aaa;
+  border-radius: 10px;
+}
+
+/* Buttons below card */
+.button_part {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.button_part button {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.button_part button:nth-child(1) {
+  background: #d9ff71;
+  color: #2c4700;
+}
+
+.button_part button:nth-child(2) {
+  background: #ff6b6b;
+  color: white;
+}
+
+.button_part button:hover {
+  transform: translateY(-3px);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*  */
+/* Input + Textarea (edit mode) */
+.EditInput {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: 1px solid #cfcfcf;
+    outline: none;
+    margin-bottom: 12px;
+    background: #f7f7f7;
+    color: #333;
+    transition: all 0.25s ease;
+    font-weight: 500;
+}
+
+.EditInput:focus {
+    border-color: #4a8fff;
+    box-shadow: 0 0 6px rgba(74, 143, 255, 0.4);
+    background: #fff;
+}
+
+/* Textarea */
+.EditTextarea {
+    width: 100%;
+    min-height: 90px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #cfcfcf;
+    background: #f7f7f7;
+    resize: vertical;
+    font-size: 16px;
+    color: #333;
+    outline: none;
+    transition: all .25s ease;
+}
+
+.EditTextarea:focus {
+    border-color: #4a8fff;
+    box-shadow: 0 0 6px rgba(74, 143, 255, 0.4);
+    background: #fff;
+}

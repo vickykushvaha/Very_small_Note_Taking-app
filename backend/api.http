@@ -1,0 +1,38 @@
+POST http://localhost:9090/api/v1/note/create_note
+Content-Type: application/json
+
+{
+ "title":"hello i am first note",
+ "content":"physics note heres aiurhfioawre rhoifgh nduilcvhq kujlsfhncuiasdlfewa huiemnhcxfuidofow jkhlesfhiljdmfcxheisd;rfcwe aeshncklflweuikafjmdcukslaf kdfchujnlkufsamjkxulfhsda acxdsuhifnchadslukmcsdahuiklo; kluadhismxfclkadusfncdsfs adusklncfkladsmxcfkulsa kladsnfcxdshmjkulmfxjskuh dfushkmxacfkadsxhfk, xsdaufknmsdacklmxhfuhkdls cudksfhxmcnaduskjlfxmhfilumfxhsadjk fxsdfmcdasf sxdhfdsaf .fhsdkmxfk.sad, ffhymn sda.fhx fj.xdsax hfds,mxa,,hfn cxdus,fck hsafcxlsd",
+ "createdBy":"vicky"
+}
+
+
+# GET http://localhost:9090/api/v1/note/all_note
+# Content-Type: application/json
+
+# {
+ 
+# }
+
+
+
+# PUT http://localhost:9090/api/v1/note/update_note/692056222114307ea5c938ae
+# Content-Type: application/json
+
+# {
+#  "title":"hello i am first note but update note ssss",
+#  "content":"physics and che note here"
+#  }
+
+
+# DELETE http://localhost:9090/api/v1/note/delete_note/6920556c70a14ba9b4a7aede
+# Content-Type: application/json
+
+# {
+ 
+# }
+
+
+
+
